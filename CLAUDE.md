@@ -9,7 +9,7 @@
 > - **La Meet está diferida** y fuera de la v1 (decisiones 4, 17 y 28): el soporte va por WhatsApp.
 > - **El documento del titular sale del ERP** y no se pide en pantalla; el número completo se guarda y el
 >   backoffice ve los últimos 4 dígitos (decisiones del 08/09 y 62).
-> - **Un banco necesita 30 preguntas para publicar** (decisión 12), de 4 opciones (decisión 13).
+> - **Un banco necesita 11 preguntas para publicar** (decisión 79), de 4 o 5 opciones (decisión 80).
 > - **El 80 % por posición del cursor es el criterio de producción** (decisión 1).
 > - **Regrabar no caduca la aprobación** (decisiones 10 y 11).
 > - **El importador de preguntas está prendido** (decisiones 29, 41 y 42).
